@@ -1,9 +1,34 @@
-.navbar {}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 12px 40px;
+  background-color: var(--cor-branco);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
 
 .logo {
   height: 50px;
 }
 
-.links {}
+.links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
 
-.link {}
+.link {
+  text-decoration: none;
+  color: var(--cor-primaria);
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.link:hover {
+  color: var(--cor-destaque);
+}

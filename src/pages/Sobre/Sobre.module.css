@@ -1,0 +1,28 @@
+.container {
+  flex: 1;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.titulo {
+  color: var(--cor-primaria);
+  font-size: 2.2rem;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.secao {
+  margin-bottom: 32px;
+}
+
+.subtitulo {
+  color: var(--cor-primaria);
+  margin-bottom: 8px;
+  border-left: 4px solid var(--cor-destaque);
+  padding-left: 12px;
+}
+
+.texto {
+  text-align: justify;
+}

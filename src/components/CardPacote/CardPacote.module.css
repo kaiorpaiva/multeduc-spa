@@ -1,7 +1,50 @@
-.card {}
-.imagem {}
-.conteudo {}
-.titulo {}
-.descricao {}
-.lista {}
-.item {}
+.card {
+  width: 300px;
+  background-color: var(--cor-branco);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.imagem {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.conteudo {
+  padding: 20px;
+}
+
+.titulo {
+  color: var(--cor-primaria);
+  margin-bottom: 8px;
+}
+
+.descricao {
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.lista {
+  list-style: none;
+}
+
+.item {
+  padding: 6px 0;
+  border-top: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+}
+
+.item::before {
+  content: '✓ ';
+  color: var(--cor-destaque);
+  font-weight: bold;
+}

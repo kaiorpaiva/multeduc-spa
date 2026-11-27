@@ -1,0 +1,40 @@
+.container {
+  flex: 1;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.titulo {
+  color: var(--cor-primaria);
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+.texto {
+  margin-bottom: 32px;
+}
+
+.lista {
+  list-style: none;
+  background-color: var(--cor-branco);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 24px;
+  text-align: left;
+}
+
+.item {
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.link {
+  color: var(--cor-primaria);
+  font-weight: 600;
+}

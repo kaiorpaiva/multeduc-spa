@@ -1,7 +1,32 @@
-.rodape {}
+.rodape {
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+  text-align: center;
+  padding: 32px 20px;
+}
 
-.links {}
+.links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin-bottom: 16px;
+}
 
-.link {}
+.link {
+  color: var(--cor-branco);
+  text-decoration: none;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
 
-.copy {}
+.link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.copy {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}

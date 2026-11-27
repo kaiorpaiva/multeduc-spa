@@ -1,4 +1,4 @@
-import styles from './Contato.module.css';
+import styles from "./Contato.module.css";
 
 function Contato() {
   return (
@@ -10,13 +10,15 @@ function Contato() {
 
       <ul className={styles.lista}>
         <li className={styles.item}>
-          <strong>Endereço: Cidade Nova III - Tv. Sn Oito, nº 11 - Coqueiro, Ananindeua - PA, 67130-235</strong> 
+          <strong>
+            Endereço: Cidade Nova III - Tv. Sn Oito, nº 11 - Coqueiro,
+            Ananindeua - PA, 67130-235
+          </strong>
         </li>
         <li className={styles.item}>
-          <strong>WhatsApp: (91) 8404-0201</strong>{' '}
-  
+          <strong>WhatsApp:</strong>{" "}
           <a
-            href="https://wa.me/55[DDD][NUMERO]"
+            href="https://wa.me/5591984040201"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.link}
@@ -25,7 +27,7 @@ function Contato() {
           </a>
         </li>
         <li className={styles.item}>
-          <strong>Instagram:</strong>{' '}
+          <strong>Instagram:</strong>{" "}
           <a
             href="https://instagram.com/multeducpa"
             target="_blank"
